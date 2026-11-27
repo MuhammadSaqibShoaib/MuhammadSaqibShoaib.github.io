@@ -9,7 +9,7 @@ PROFILE = {
         "to the systems that keep them running with real players: multiplayer, live backends, ads, "
         "analytics and releases. 4+ years in Unity and C#, now also building MetaHuman characters in Unreal Engine 5."
     ),
-    "email": "saqibshoaib37@gmail.com",
+    "email": "muhammadsaqibdev37@gmail.com",
     "whatsapp": "923249056074",
     "phone_display": "+92 324 9056074",
     "linkedin": "https://www.linkedin.com/in/muhammad-saqib5436",
